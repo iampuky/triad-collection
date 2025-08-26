@@ -1,0 +1,2125 @@
+{
+  "Em": {
+    "name": "Em",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "Em",
+          "seq": [
+            0,
+            2,
+            "x",
+            0,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            12,
+            14,
+            "x",
+            12,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            7,
+            9,
+            "x",
+            8,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            "x",
+            2,
+            4,
+            "x",
+            3
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "Em/G",
+          "seq": [
+            3,
+            "x",
+            2,
+            4,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            10,
+            "x",
+            9,
+            12,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            "x",
+            5,
+            7
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "Em/B",
+          "seq": [
+            7,
+            "x",
+            5,
+            "x",
+            5,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            2,
+            "x",
+            0,
+            "x",
+            0
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            14,
+            "x",
+            12,
+            "x",
+            12
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            "x",
+            9,
+            12,
+            "x",
+            12
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            9,
+            8,
+            7
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            "x",
+            2,
+            0,
+            0,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            "x",
+            14,
+            12,
+            12,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            "x",
+            7,
+            5,
+            4,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Em",
+          "seq": [
+            12,
+            10,
+            9,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            0,
+            0,
+            0
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            12,
+            12,
+            12
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            4,
+            5,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            "x",
+            10,
+            9,
+            9,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Em/G",
+          "seq": [
+            3,
+            2,
+            2,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            4,
+            5,
+            3
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            "x",
+            9,
+            9,
+            8,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            2,
+            2,
+            0,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            "x",
+            14,
+            14,
+            12,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Em/B",
+          "seq": [
+            7,
+            7,
+            5,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "F": {
+    "name": "F",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "F",
+          "seq": [
+            1,
+            3,
+            "x",
+            2,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "F",
+          "seq": [
+            "x",
+            8,
+            10,
+            "x",
+            10,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            5,
+            "x",
+            5
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "F/A",
+          "seq": [
+            5,
+            "x",
+            3,
+            5,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "F/A",
+          "seq": [
+            "x",
+            12,
+            "x",
+            10,
+            13,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "F/A",
+          "seq": [
+            "x",
+            "x",
+            7,
+            "x",
+            6,
+            8
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "F/C",
+          "seq": [
+            8,
+            "x",
+            7,
+            "x",
+            6,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "F/C",
+          "seq": [
+            "x",
+            3,
+            "x",
+            2,
+            "x",
+            1
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "F/C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            "x",
+            10,
+            13
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "F",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            10,
+            10,
+            8
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            2,
+            1,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "F",
+          "seq": [
+            "x",
+            8,
+            7,
+            5,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "F",
+          "seq": [
+            13,
+            12,
+            10,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "F/A",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            2,
+            1,
+            1
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "F/A",
+          "seq": [
+            "x",
+            "x",
+            7,
+            5,
+            6,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "F/A",
+          "seq": [
+            "x",
+            12,
+            10,
+            10,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "F/A",
+          "seq": [
+            5,
+            3,
+            3,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "F/C",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            5,
+            6,
+            5
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "F/C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            10,
+            10,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "F/C",
+          "seq": [
+            "x",
+            3,
+            3,
+            2,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "F/C",
+          "seq": [
+            8,
+            8,
+            7,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "G": {
+    "name": "G",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "G",
+          "seq": [
+            3,
+            5,
+            "x",
+            4,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            "x",
+            10,
+            12,
+            "x",
+            12,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            7,
+            "x",
+            7
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "G/B",
+          "seq": [
+            7,
+            "x",
+            5,
+            7,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            2,
+            "x",
+            0,
+            3,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            14,
+            "x",
+            12,
+            15,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            "x",
+            9,
+            "x",
+            8,
+            10
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "G/D",
+          "seq": [
+            10,
+            "x",
+            9,
+            "x",
+            8,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            5,
+            "x",
+            4,
+            "x",
+            3
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            "x",
+            0,
+            "x",
+            0,
+            3
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            "x",
+            12,
+            "x",
+            12,
+            15
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "G",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            12,
+            12,
+            10
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            4,
+            3,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            "x",
+            10,
+            9,
+            7,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            3,
+            2,
+            0,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "G",
+          "seq": [
+            15,
+            14,
+            12,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            4,
+            3,
+            3
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            "x",
+            9,
+            7,
+            8,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            2,
+            0,
+            0,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            "x",
+            14,
+            12,
+            12,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "G/B",
+          "seq": [
+            7,
+            5,
+            5,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            7,
+            8,
+            7
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            "x",
+            0,
+            0,
+            0,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            "x",
+            12,
+            12,
+            12,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            "x",
+            5,
+            5,
+            4,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "G/D",
+          "seq": [
+            9,
+            9,
+            8,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "Am": {
+    "name": "Am",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "Am",
+          "seq": [
+            5,
+            7,
+            "x",
+            5,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            0,
+            2,
+            "x",
+            1,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            12,
+            14,
+            "x",
+            13,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            "x",
+            7,
+            9,
+            "x",
+            8
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "Am/C",
+          "seq": [
+            8,
+            "x",
+            7,
+            9,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Am/C",
+          "seq": [
+            "x",
+            3,
+            "x",
+            2,
+            5,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Am/C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            "x",
+            10,
+            12
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "Am/E",
+          "seq": [
+            12,
+            "x",
+            10,
+            "x",
+            10,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Am/E",
+          "seq": [
+            "x",
+            7,
+            "x",
+            5,
+            "x",
+            5
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Am/E",
+          "seq": [
+            "x",
+            "x",
+            2,
+            5,
+            "x",
+            5
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            2,
+            1,
+            0
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            14,
+            13,
+            12
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            "x",
+            7,
+            5,
+            5,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            "x",
+            12,
+            10,
+            9,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Am",
+          "seq": [
+            5,
+            3,
+            2,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "Am/C",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            5,
+            5,
+            5
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Am/C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            9,
+            10,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Am/C",
+          "seq": [
+            "x",
+            3,
+            2,
+            2,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Am/C",
+          "seq": [
+            6,
+            7,
+            7,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "Am/E",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            9,
+            10,
+            8
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Am/E",
+          "seq": [
+            "x",
+            "x",
+            2,
+            2,
+            1,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Am/E",
+          "seq": [
+            "x",
+            7,
+            7,
+            5,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Am/E",
+          "seq": [
+            12,
+            12,
+            10,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "B°": {
+    "name": "B°",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "B°",
+          "seq": [
+            7,
+            8,
+            "x",
+            7,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "B°",
+          "seq": [
+            "x",
+            2,
+            3,
+            "x",
+            3,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "B°",
+          "seq": [
+            "x",
+            "x",
+            9,
+            10,
+            "x",
+            10
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "B°/D",
+          "seq": [
+            10,
+            "x",
+            9,
+            10,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            5,
+            "x",
+            4,
+            6,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            "x",
+            0,
+            "x",
+            0,
+            1
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            "x",
+            12,
+            "x",
+            12,
+            13
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "B°/F",
+          "seq": [
+            1,
+            "x",
+            0,
+            "x",
+            0,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            13,
+            "x",
+            12,
+            "x",
+            12,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            "x",
+            8,
+            "x",
+            7,
+            "x",
+            7
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            "x",
+            3,
+            7
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "B°",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            4,
+            3,
+            1
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "B°",
+          "seq": [
+            "x",
+            "x",
+            9,
+            7,
+            6,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "B°",
+          "seq": [
+            "x",
+            14,
+            12,
+            10,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "B°",
+          "seq": [
+            7,
+            5,
+            3,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            7,
+            6,
+            7
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            "x",
+            12,
+            10,
+            12,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            "x",
+            5,
+            3,
+            4,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "B°/D",
+          "seq": [
+            10,
+            8,
+            9,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "B°/F",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            10,
+            12,
+            10
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            4,
+            3,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            "x",
+            8,
+            9,
+            7,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            1,
+            2,
+            0,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "B°/F",
+          "seq": [
+            13,
+            14,
+            12,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "C": {
+    "name": "C",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "C",
+          "seq": [
+            8,
+            10,
+            "x",
+            9,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            3,
+            5,
+            "x",
+            5,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            12,
+            "x",
+            12
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "C/E",
+          "seq": [
+            12,
+            "x",
+            10,
+            12,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            7,
+            "x",
+            5,
+            8,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            "x",
+            2,
+            "x",
+            1,
+            3
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "C/G",
+          "seq": [
+            3,
+            "x",
+            2,
+            "x",
+            1,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            10,
+            "x",
+            9,
+            "x",
+            8
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            "x",
+            5,
+            8
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            5,
+            5,
+            3
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            "x",
+            10,
+            9,
+            8,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            3,
+            2,
+            0,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            "x",
+            15,
+            14,
+            12,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "C",
+          "seq": [
+            8,
+            7,
+            5,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            9,
+            8,
+            8
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            "x",
+            2,
+            0,
+            1,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            "x",
+            14,
+            12,
+            13,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            "x",
+            7,
+            5,
+            5,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "C/E",
+          "seq": [
+            12,
+            10,
+            10,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            0,
+            1,
+            0
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            12,
+            13,
+            12
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            "x",
+            5,
+            5,
+            5,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            "x",
+            10,
+            10,
+            9,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "C/G",
+          "seq": [
+            3,
+            3,
+            2,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  },
+  "Dm": {
+    "name": "Dm",
+    "groups": {
+      "Triada Abierta (Fund)": [
+        {
+          "name": "Dm",
+          "seq": [
+            10,
+            12,
+            "x",
+            10,
+            "x",
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Dm",
+          "seq": [
+            "x",
+            5,
+            7,
+            "x",
+            6,
+            "x"
+          ],
+          "label": "Abierta Fund"
+        },
+        {
+          "name": "Dm",
+          "seq": [
+            "x",
+            "x",
+            0,
+            2,
+            "x",
+            1
+          ],
+          "label": "Abierta Fund"
+        }
+      ],
+      "Triada Abierta (1ra Inv)": [
+        {
+          "name": "Dm/F",
+          "seq": [
+            1,
+            "x",
+            0,
+            2,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            13,
+            "x",
+            12,
+            14,
+            "x",
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            "x",
+            8,
+            "x",
+            7,
+            10,
+            "x"
+          ],
+          "label": "Abierta 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            "x",
+            3,
+            5
+          ],
+          "label": "Abierta 1 Inv"
+        }
+      ],
+      "Triada Abierta (2da Inv)": [
+        {
+          "name": "Dm/A",
+          "seq": [
+            5,
+            "x",
+            3,
+            "x",
+            3,
+            "x"
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Dm/A",
+          "seq": [
+            "x",
+            12,
+            "x",
+            10,
+            "x",
+            10
+          ],
+          "label": "Abierta 2 Inv"
+        },
+        {
+          "name": "Dm/A",
+          "seq": [
+            "x",
+            "x",
+            7,
+            10,
+            "x",
+            10
+          ],
+          "label": "Abierta 2 Inv"
+        }
+      ],
+      "Triada Cerrada (Fund)": [
+        {
+          "name": "Dm",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            7,
+            6,
+            5
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Dm",
+          "seq": [
+            "x",
+            "x",
+            12,
+            10,
+            10,
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Dm",
+          "seq": [
+            "x",
+            5,
+            3,
+            2,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        },
+        {
+          "name": "Dm",
+          "seq": [
+            10,
+            8,
+            7,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada Fund"
+        }
+      ],
+      "Triada Cerrada (1ra Inv)": [
+        {
+          "name": "Dm/F",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            10,
+            10,
+            10
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            "x",
+            "x",
+            3,
+            2,
+            3,
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            "x",
+            8,
+            7,
+            7,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            1,
+            0,
+            0,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        },
+        {
+          "name": "Dm/F",
+          "seq": [
+            13,
+            12,
+            12,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 1 Inv"
+        }
+      ],
+      "Triada Cerrada (2da Inv)": [
+        {
+          "name": "Dm/A",
+          "seq": [
+            "x",
+            "x",
+            "x",
+            2,
+            3,
+            1
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Dm/A",
+          "seq": [
+            "x",
+            "x",
+            7,
+            7,
+            6,
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Dm/A",
+          "seq": [
+            "x",
+            12,
+            12,
+            10,
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        },
+        {
+          "name": "Dm/A",
+          "seq": [
+            5,
+            5,
+            3,
+            "x",
+            "x",
+            "x"
+          ],
+          "label": "Cerrada 2 Inv"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Diccionario de Triadas</title>
+<style>
+body { font-family:sans-serif; margin:20px; background:#f9f9f9; }
+h1 { font-size:20px; margin-bottom:16px; }
+.row { margin-bottom:16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+button.accordeBtn, button.groupBtn, button.fretToggle { padding:6px 12px; font-size:16px; border-radius:6px; border:1px solid #888; background:#fff; cursor:pointer; }
+button.accordeBtn.selected, button.groupBtn.selected, button.fretToggle.selected { background:#007bff; color:#fff; border-color:#007bff; }
+#wrap { display:flex; flex-direction:column; gap:24px; max-width:100%; }
+
+.group { display:grid; grid-auto-flow: row; grid-template-columns: repeat(auto-fill, 160px); gap:16px; justify-content:start; }
+
+@media (max-width: 800px) {
+  .group { grid-template-columns: repeat(2, 160px); justify-content: center; }
+}
+
+@media print {
+  body { margin: 0; background: #fff; }
+  #wrap, .group { display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-start; }
+  .card { flex: 0 1 auto; max-width: none; page-break-inside: avoid; }
+  h1, h2 { color: #000; }
+  select, button { display: none; } /* ocultar controles al imprimir */
+}
+
+.card { background:#fff; padding:8px; border:1px solid #ddd; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,.08); flex:0 1 160px; max-width:160px; box-sizing:border-box; }
+</style>
+</head>
+<body>
+
+<h1>Diccionario de Triadas (by @iampuky)</h1>
+
+<div class="row">
+  <label>Seleccionar acordes:</label>
+  <div id="chordButtons" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
+</div>
+
+<div class="row">
+  <label>Filtrar grupos:</label>
+  <div id="groupFilters"></div>
+</div>
+
+<div class="row">
+  <label>Traste central:</label>
+  <button id="decFret">-</button>
+  <input type="number" id="fretNum" value="1" min="0" style="width:50px;">
+  <button id="incFret">+</button>
+  <button id="enableFret" class="fretToggle">Filtro OFF</button>
+</div>
+
+<div id="wrap"></div>
+
+<script>
+// ====== drawChord ======
+function drawChord(seq, chordName="") {
+  const W=160,H=200,P=16,STRINGS=6,BASE_FRETS=4;
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('width',"100%"); svg.setAttribute('height',H); svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const top=P+28,bottom=H-P;
+  const fretsTocados = seq.filter(v=>v!=='x').map(v=>typeof v==='number'?v:0);
+  const minFret=fretsTocados.length?Math.min(...fretsTocados.filter(v=>v>0)):1;
+  const maxFret=fretsTocados.length?Math.max(...fretsTocados):1;
+  let baseFret = fretsTocados.includes(0)?1:Math.max(1,minFret);
+  const fretsToShow=Math.max(BASE_FRETS,maxFret-baseFret+1);
+  const fGap=(bottom-top)/fretsToShow;
+  const leftMargin=P+14,rightMargin=P+20;
+  const availableWidth=W-leftMargin-rightMargin;
+  const sGap=availableWidth/(STRINGS-1);
+  const fretboardWidth=sGap*(STRINGS-1);
+  const offsetX=(W-fretboardWidth)/2;
+  svg.appendChild(text(W/2,P+6,chordName,{size:16}));
+  for(let i=0;i<=fretsToShow;i++){ const y=top+i*fGap; svg.appendChild(line(offsetX,y,offsetX+fretboardWidth,y,{w:i===0&&baseFret===1?4:1.5})); }
+  for(let s=0;s<STRINGS;s++){ const x=offsetX+s*sGap; svg.appendChild(line(x,top,x,bottom,{stroke:'#333'})); }
+  for(let s=0;s<STRINGS;s++){ const v=seq[s],x=offsetX+s*sGap; if(v==='x') continue; let y,r=6; if(v===0){y=top-fGap/4;r=4;svg.appendChild(circle(x,y,r,{fill:'none',stroke:'#111',w:1.5}));}else{y=top+(v-baseFret+0.5)*fGap;svg.appendChild(circle(x,y,r,{fill:'#111'}));} }
+  if(baseFret>1){ const cardWidth=svg.parentElement?svg.parentElement.clientWidth:W; const rightLimit=cardWidth-4; svg.appendChild(text(rightLimit,top+fGap/2,baseFret+"fr",{size:12,anchor:'end'})); }
+  return svg;
+  function line(x1,y1,x2,y2,o={}){const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',x1);l.setAttribute('y1',y1);l.setAttribute('x2',x2);l.setAttribute('y2',y2);l.setAttribute('stroke',o.stroke||'#222');l.setAttribute('stroke-width',o.w||2);return l;}
+  function circle(x,y,r,o={}){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',r);if(o.fill)c.setAttribute('fill',o.fill);if(o.stroke)c.setAttribute('stroke',o.stroke);if(o.w)c.setAttribute('stroke-width',o.w);return c;}
+  function text(x,y,t,o={}){const tx=document.createElementNS('http://www.w3.org/2000/svg','text');tx.setAttribute('x',x);tx.setAttribute('y',y);tx.setAttribute('text-anchor',o.anchor||'middle');tx.setAttribute('font-size',o.size||12);tx.textContent=t;return tx;}
+}
+
+// ====== Auxiliares ======
+function avgFret(seq){ const nums=seq.filter(v=>v!=='x').map(v=>typeof v==='number'?v:0); return nums.length?nums.reduce((a,b)=>a+b,0)/nums.length:0; }
+
+// ====== Galería ======
+(async function(){
+  const wrap=document.getElementById('wrap');
+  const chordButtonsDiv=document.getElementById('chordButtons');
+  const groupFiltersDiv=document.getElementById('groupFilters');
+  const fretNum=document.getElementById('fretNum');
+  const incFret=document.getElementById('incFret');
+  const decFret=document.getElementById('decFret');
+  const enableFretBtn=document.getElementById('enableFret');
+
+  const acordes=await fetch('acordes.json').then(r=>r.json());
+  const allGroups=new Set();
+  Object.values(acordes).forEach(c=>Object.keys(c.groups).forEach(g=>allGroups.add(g)));
+  const groupFilters={}; allGroups.forEach(g=>groupFilters[g]=true);
+
+  // Filtro de grupos como botones
+  allGroups.forEach(g=>{
+    const btn=document.createElement('button'); btn.className='groupBtn selected'; btn.textContent=g.replaceAll('-',' ');
+    btn.onclick=()=>{ btn.classList.toggle('selected'); groupFilters[g]=!groupFilters[g]; showSelected(); };
+    groupFiltersDiv.appendChild(btn);
+  });
+
+  // Botones de acordes
+  const selectedChords=new Set();
+  Object.keys(acordes).forEach(k=>{
+    const btn=document.createElement('button'); btn.className='accordeBtn'; btn.textContent=k;
+    btn.onclick=()=>{ 
+      if(selectedChords.has(k)){selectedChords.delete(k); btn.classList.remove('selected');}
+      else{selectedChords.add(k); btn.classList.add('selected');}
+      showSelected();
+    };
+    chordButtonsDiv.appendChild(btn);
+  });
+
+  // Botones + input traste
+  incFret.onclick=()=>{fretNum.value=parseInt(fretNum.value)+1; showSelected();};
+  decFret.onclick=()=>{fretNum.value=Math.max(0,parseInt(fretNum.value)-1); showSelected();};
+  fretNum.onchange=()=>showSelected();
+  enableFretBtn.classList.remove('selected'); enableFretBtn.textContent='Filtro de traste OFF';
+  let fretActive=false;
+  enableFretBtn.onclick=()=>{ fretActive=!fretActive; enableFretBtn.classList.toggle('selected'); enableFretBtn.textContent=fretActive?'Filtro de traste ON':'Filtro de traste OFF'; showSelected(); };
+
+  function showSelected(){
+    wrap.innerHTML='';
+    Array.from(selectedChords).forEach(chKey=>{
+      const chord=acordes[chKey];
+      const h2=document.createElement('h2'); h2.textContent=chKey; wrap.appendChild(h2);
+      const groupWrap=document.createElement('div'); groupWrap.className='group'; wrap.appendChild(groupWrap);
+      let allVariants=[]; Object.keys(chord.groups).forEach(g=>{if(groupFilters[g]) allVariants.push(...chord.groups[g]);});
+      const tCenter=parseInt(fretNum.value);
+      const filtered=allVariants.filter(v=>!fretActive || (avgFret(v.seq)>=tCenter-1 && avgFret(v.seq)<=tCenter+1));
+      filtered.sort((a,b)=>avgFret(a.seq)-avgFret(b.seq));
+      filtered.forEach(ver=>{ const div=document.createElement('div'); div.className='card'; div.title=ver.label; div.appendChild(drawChord(ver.seq,ver.name)); groupWrap.appendChild(div); });
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
+
